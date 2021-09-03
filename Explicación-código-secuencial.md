@@ -90,4 +90,5 @@ Ahora, se comienza con un ciclo `for `para aplicar el método numérico. Como se
 }
 ```
 La siguiente parte corresponde al ` main`. Se declaran los nombres de cada uno de los archivos que mostrarán los resultados del método numérico para cada ecuación. Luego, se guarda el tiempo de inicio y se ejecuta cuatro veces el método Runge-Kutta de orden 4, una vez para cada ecuación diferencial, de forma secuencial. Después, se guarda el tiempo de fin y se calcula el tiempo que tardó el programa. Para este programa secuencial, el tiempo de ejecución fue de **0.501 seg**:
-
+![screen_sec](https://user-images.githubusercontent.com/38736789/132075275-0bfd75cb-22d7-42ab-a618-9110a9ef7a4d.png)
+![screen_paral](https://user-images.githubusercontent.com/38736789/132075299-df6740c0-95b6-4e74-9497-88b4ae90081d.png)
