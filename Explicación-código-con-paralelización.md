@@ -122,3 +122,5 @@ int main()
 ```
 Para este programa con paralelización, el tiempo de ejecución fue de **0.488 seg**:
 ![screen_paral](https://user-images.githubusercontent.com/38736789/132075299-df6740c0-95b6-4e74-9497-88b4ae90081d.png)
+
+En conclusión, si hubo una ligera diferencia entre los tiempos de ejecución. El código con paralelización ejecutó alrededor de 0.2seg más rápido que el código secuencial.
