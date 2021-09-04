@@ -112,4 +112,3 @@ int main()
 ```
 Para este programa secuencial, el tiempo de ejecución fue de **0.501 seg**:
 ![screen_sec](https://user-images.githubusercontent.com/38736789/132075275-0bfd75cb-22d7-42ab-a618-9110a9ef7a4d.png)
-![screen_paral](https://user-images.githubusercontent.com/38736789/132075299-df6740c0-95b6-4e74-9497-88b4ae90081d.png)
