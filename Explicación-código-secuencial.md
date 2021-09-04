@@ -89,6 +89,27 @@ Ahora, se comienza con un ciclo `for `para aplicar el método numérico. Como se
     fclose(fptr);
 }
 ```
-La siguiente parte corresponde al ` main`. Se declaran los nombres de cada uno de los archivos que mostrarán los resultados del método numérico para cada ecuación. Luego, se guarda el tiempo de inicio y se ejecuta cuatro veces el método Runge-Kutta de orden 4, una vez para cada ecuación diferencial, de forma secuencial. Después, se guarda el tiempo de fin y se calcula el tiempo que tardó el programa. Para este programa secuencial, el tiempo de ejecución fue de **0.501 seg**:
+La siguiente parte corresponde al ` main`. Se declaran los nombres de cada uno de los archivos que mostrarán los resultados del método numérico para cada ecuación. Luego, se guarda el tiempo de inicio y se ejecuta cuatro veces el método Runge-Kutta de orden 4, una vez para cada ecuación diferencial, de forma secuencial. Después, se guarda el tiempo de fin y se calcula el tiempo que tardó el programa.
+```c
+int main()
+{
+    char nombre1[15] = "Runge1_sec.txt";
+    char nombre2[15] = "Runge2_sec.txt";
+    char nombre3[15] = "Runge3_sec.txt";
+    char nombre4[15] = "Runge4_sec.txt";   
+
+    const double startTime = omp_get_wtime();
+
+    rungekuta(mi_N, nombre1, 1);
+    rungekuta(mi_N, nombre2, 2);
+    rungekuta(mi_N, nombre3, 3);
+    rungekuta(mi_N, nombre4, 4);
+
+    const double endTime = omp_get_wtime();
+    printf("tomo (%lf) segundos\n", (endTime -startTime));
+
+}
+```
+Para este programa secuencial, el tiempo de ejecución fue de **0.501 seg**:
 ![screen_sec](https://user-images.githubusercontent.com/38736789/132075275-0bfd75cb-22d7-42ab-a618-9110a9ef7a4d.png)
 ![screen_paral](https://user-images.githubusercontent.com/38736789/132075299-df6740c0-95b6-4e74-9497-88b4ae90081d.png)
